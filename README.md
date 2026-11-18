@@ -47,7 +47,7 @@ File: Project_Report.pdf
 
 ## Demo Video
 
-Google Drive Link: [Paste your Google Drive video link here]
+Google Drive Link: https://drive.google.com/file/d/1mJihzyRHmPPOPze_ydsYfUSMGYAwZWll/view?usp=sharing
 
 ## Author
 
